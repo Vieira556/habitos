@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronograma de Hábitos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 id="monthTitle">🌙 Meus Hábitos</h1>
+
+<div class="container">
+    <table id="habitTable">
+        <thead>
+            <tr>
+                <th class="habit-col">Hábito</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<div class="progress">
+    <p>📊 Progresso do mês</p>
+    <span id="progressText">0%</span>
+
+    <p>🔥 Streak atual</p>
+    <span id="streakText">0 dias</span>
+
+    <button id="markDayBtn">✅ Marcar tudo hoje</button>
+    <button id="resetBtn">🔄 Resetar mês</button>
+</div>
+
+<div class="chart">
+    <p>📈 Desempenho diário</p>
+    <div id="chartBars"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 12px;
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: #eaeaea;
+}
+
+h1 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.container {
+    background: #1e1e1e;
+    border-radius: 12px;
+    padding: 10px;
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    min-width: 720px;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 8px;
+    font-size: 13px;
+}
+
+.habit-col,
+.habit-name {
+    position: sticky;
+    left: 0;
+    background: #181818;
+    z-index: 2;
+    font-weight: bold;
+    min-width: 190px;
+}
+
+.habit-name span { margin-right: 6px; }
+
+th { background: #2a2a2a; }
+
+input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+}
+
+/* Progresso */
+.progress, .chart {
+    margin-top: 15px;
+    background: #1e1e1e;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+}
+
+#progressText, #streakText {
+    font-size: 24px;
+    font-weight: bold;
+    display: block;
+    margin: 6px 0;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+#markDayBtn {
+    background: #2ecc71;
+    color: #000;
+}
+
+#resetBtn {
+    background: #ff3d3d;
+    color: #fff;
+}
+
+/* Gráfico */
+#chartBars {
+    display: flex;
+    align-items: flex-end;
+    gap: 4px;
+    height: 120px;
+    margin-top: 10px;
+}
+
+.bar {
+    flex: 1;
+    background: #4caf50;
+    border-radius: 4px 4px 0 0;
+}
